@@ -63,8 +63,8 @@
 .chips { display: flex; gap: 2px; border-radius: 20px; overflow: hidden; }
 .chips span { background: rgba(250,245,241,.2); backdrop-filter: blur(25px); color: #FAF5F1; font-size: 16px; font-weight: 800; line-height: 1.2; padding: 8px 20px; }
 .chips span:first-child { border-radius: 12px 0 0 12px; }
-.chips span:only-child { border-radius: 12px; }
 .chips span:last-child { border-radius: 0 12px 12px 0; flex: 1; }
+.chips span:only-child { border-radius: 12px; }
 .grp { display: flex; flex-direction: column; gap: 16px; }
 .grp h4 { font-size: 16px; font-weight: 800; color: #FAF5F1; margin: 0; line-height: 1.2; }
 .people { font-size: 16px; color: #FAF5F1; }
