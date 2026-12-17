@@ -1,0 +1,14 @@
+/* Registration-not-open notice page */
+
+.navlink { color: #1F4357; }
+.navlink:hover { color: #C94714; }
+.pill, .btn { background: #C94714; color: #FAF5F1; }
+.pill::before, .btn::before { background: #1F4357; }
+.pill:hover, .btn:hover { color: #FAF5F1; }
+
+.notice { padding-top: clamp(140px,15vw,200px); min-height: 70vh; display: flex; align-items: center; }
+.notice .in { display: flex; justify-content: center; }
+.notice__box { max-width: 600px; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center; }
+.notice__box h1 { color: #C94714; }
+.notice__box p { font-size: 16px; line-height: 1.5; margin: 0; }
+.notice__box .btn { align-self: center; }
