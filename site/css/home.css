@@ -97,7 +97,7 @@
 .members { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
 .mc { background: #FFE4D0; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
 .mc h4 { font-size: 16px; font-weight: 800; color: #1F4357; margin: 0; line-height: 1.2; }
-.mc p { font-size: 10px; line-height: 1.3; color: #1F4357; margin: 0; }
+.mc p { font-size: 12px; line-height: 1.4; color: #1F4357; margin: 0; }
 
 .prog :focus-visible, .hero :focus-visible { outline-color: #FFC9A4; }
 
