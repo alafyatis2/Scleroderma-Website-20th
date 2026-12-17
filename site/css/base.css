@@ -56,6 +56,7 @@ img { display: block; }
   box-shadow: 0 1px 0 #E8E6DF;
 }
 .nav__in { max-width: 1200px; margin: 0 auto; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.nav__logo-link { display: flex; align-items: center; flex: none; line-height: 0; }
 .nav__logo { width: 54px; height: 54px; flex: none; transition: width var(--dur-3) var(--ease-standard), height var(--dur-3) var(--ease-standard); }
 .nav.is-stuck .nav__logo { width: 40px; height: 40px; }
 .nav__logo--orange { display: none; }
