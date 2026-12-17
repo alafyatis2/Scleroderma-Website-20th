@@ -131,7 +131,7 @@ function select(i) {
   p.scrollTop = 0;
 }
 select(0);
-document.getElementById('commGrid').innerHTML = Array.from({ length: 3 }, () => MEMBERS.map(m => `<div class="mc"><h4>${escHtml(m[0])}</h4><p>${escHtml(m[1])}</p></div>`).join('')).join('');
+document.getElementById('commGrid').innerHTML = MEMBERS.map(m => `<div class="mc"><h4>${escHtml(m[0])}</h4><p>${escHtml(m[1])}</p></div>`).join('');
 requestAnimationFrame(() => {
   initRevealWithSweep('#about .col > *, .cta, .prog .tabs, .prog .glass, .prog__link, .chairs > *, .members > *');
 });
