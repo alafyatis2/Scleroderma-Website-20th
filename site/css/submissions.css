@@ -27,6 +27,7 @@ li { text-wrap: pretty; }
 .subs { padding-top: clamp(140px,15vw,200px); }
 .main { display: flex; flex-direction: column; gap: 40px; }
 .dates { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.dates--2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
 .date { background: #FFE4D0; border-radius: 12px; padding: clamp(20px,2.2vw,32px); display: flex; flex-direction: column; gap: 12px; }
 .date p:first-child { font-weight: 800; color: #C94714; }
 .date p:last-child { font-weight: 800; color: #1F4357; }
